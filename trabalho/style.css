@@ -1,0 +1,54 @@
+*
+{
+    box-sizing: border-box;
+}
+
+body
+{
+    margin: 0;
+}
+
+h1
+{
+    margin: 0;
+}
+
+.logo
+{
+    padding: 15px 15px;
+    margin: 0;
+    height: 90px;
+}
+
+nav
+{
+    display: flex;
+}
+
+nav a
+{
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a i
+{
+    height: 20px;
+    width: auto;
+    margin-right: 8px;
+}
+
+nav a:hover
+{
+    text-decoration: underline;
+}
+
+.header
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #00a14b;
+    padding: 5px 10px;
+}
